@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.22)
 
-project(KlangbildOpto VERSION 1.0.0)
+project(KlangbildOpto VERSION 1.1.0)
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -30,6 +30,7 @@ juce_add_plugin(KlangbildOpto
     PLUGIN_CODE Kbop
     FORMATS ${KB_FORMATS}
     PRODUCT_NAME "Klangbild Opto"
+    PLUGIN_NAME "KB Opto"
     IS_SYNTH FALSE
     NEEDS_MIDI_INPUT FALSE
     NEEDS_MIDI_OUTPUT FALSE
